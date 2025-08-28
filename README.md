@@ -1,7 +1,7 @@
 # QM Atom — Mekanika Kuantum Atom Hidrogen Pake Python
 
-Gw Lagi buat proyek kecil-kecilan tapi kece buat ngitung dan nampilin bentuk-bentuk **orbital elektron** di atom hidrogen (alias potensial Coulomb),
-Di sini kita pake **satuan atomik** 
+Gw Lagi buat proyek kecil-kecilan buat ngitung dan nampilin bentuk-bentuk **orbital elektron** di atom hidrogen (alias potensial Coulomb),
+Di sini kita pake **satuan atomik** https://github.com/Daniel-dev287/Mekanika-kuantum---atomic-hydrogen/blob/main/README.md
 
 ---
 
